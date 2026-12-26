@@ -1,5 +1,7 @@
 # AlgoVoi MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chopmob-cloud-algovoi-platform-adapters-2284121e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chopmob-cloud-algovoi-platform-adapters-2284121e)
+
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that exposes AlgoVoi's payment infrastructure as tools any MCP client can call — Claude Desktop, Claude Code, Cursor, Windsurf, or any other MCP-compatible assistant.
 
 Ships as **two packages**:
